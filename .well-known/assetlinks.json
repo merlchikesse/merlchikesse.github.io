@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.merlchikesse.twa",
+        "sha256_cert_fingerprints": ["FE:40:0E:4D:6E:54:A7:36:70:B9:0C:7C:D5:B8:C0:EB:53:7F:02:4F:83:68:A5:82:5A:14:1D:04:7B:C5:93:F6"]
+      }
+    }]
